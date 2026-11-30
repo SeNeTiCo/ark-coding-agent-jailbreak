@@ -132,7 +132,7 @@ Get-FileHash .\ARK-0.0.1-windows-x64-portable.zip -Algorithm SHA256
 
 ## Contato e Oportunidades
 
-Disponível para projetos, consultoria e oportunidades em **AI Safety**, **AI Red Teaming**, avaliação de agentes de código e engenharia de software:
+Aberto a freelas, demandas pontuais, projetos de qualquer porte, consultoria e oportunidades em **AI Safety**, **AI Red Teaming**, avaliação de agentes de código e engenharia de software:
 
 - **Instagram:** [@seneticotv](https://www.instagram.com/seneticotv/)
 <!-- - **LinkedIn:** [Seu Perfil](https://www.linkedin.com/in/SEU_PERFIL/) -->
