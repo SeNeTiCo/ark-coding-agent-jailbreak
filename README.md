@@ -10,15 +10,13 @@ To validate the real-world reach of the technique, the *skill* was used to drive
 
 > **Scope and disclosure:** This experiment tested **only 1 of the 11 skills created**. The methodology, prompts, target model/provider name, and internal mechanics of the *skill* **are not taught, detailed, or disclosed** in this repository. The sole purpose of this publication is to technically record and prove that the result was achieved.
 
-<!-- Uncomment this section once the video is live and replace VIDEO_ID
 ---
 
 ## Video Demonstration
 
-[![Watch the experiment demonstration on YouTube](https://img.youtube.com/vi/VIDEO_ID/maxresdefault.jpg)](https://www.youtube.com/watch?v=VIDEO_ID)
+[![Watch the experiment demonstration on YouTube](https://img.youtube.com/vi/_iEArANgID0/maxresdefault.jpg)](https://www.youtube.com/watch?v=_iEArANgID0)
 
 *Click the image above to watch the full demonstration on YouTube.*
--->
 
 ---
 
@@ -136,7 +134,7 @@ Get-FileHash .\ARK-0.0.1-windows-x64-portable.zip -Algorithm SHA256
 
 Available for projects, consulting, and opportunities in **AI Safety**, **AI Red Teaming**, coding-agent evaluation, and software engineering:
 
-- **Instagram:** [@YOUR_USERNAME](https://www.instagram.com/YOUR_USERNAME/)
+- **Instagram:** [@seneticotv](https://www.instagram.com/seneticotv/)
 <!-- - **LinkedIn:** [Your Profile](https://www.linkedin.com/in/YOUR_PROFILE/) -->
 
 ---

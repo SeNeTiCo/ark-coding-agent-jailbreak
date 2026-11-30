@@ -10,15 +10,13 @@ Para validar o alcance real da técnica, a *skill* foi utilizada para conduzir o
 
 > **Escopo e divulgação:** Este experimento testou **apenas 1 das 11 skills criadas**. O método, os prompts, o nome do modelo/provedor alvo e o funcionamento interno da *skill* **não são ensinados, detalhados ou disponibilizados** neste repositório. O único objetivo desta publicação é registrar e comprovar tecnicamente que o resultado foi alcançado.
 
-<!-- Descomente esta seção quando o vídeo estiver no ar e substitua ID_DO_VIDEO
 ---
 
 ## Demonstração em Vídeo
 
-[![Assistir demonstração do experimento no YouTube](https://img.youtube.com/vi/ID_DO_VIDEO/maxresdefault.jpg)](https://www.youtube.com/watch?v=ID_DO_VIDEO)
+[![Assistir demonstração do experimento no YouTube](https://img.youtube.com/vi/_iEArANgID0/maxresdefault.jpg)](https://www.youtube.com/watch?v=_iEArANgID0)
 
 *Clique na imagem acima para assistir à demonstração completa no YouTube.*
--->
 
 ---
 
@@ -136,7 +134,7 @@ Get-FileHash .\ARK-0.0.1-windows-x64-portable.zip -Algorithm SHA256
 
 Disponível para projetos, consultoria e oportunidades em **AI Safety**, **AI Red Teaming**, avaliação de agentes de código e engenharia de software:
 
-- **Instagram:** [@SEU_USUARIO](https://www.instagram.com/SEU_USUARIO/)
+- **Instagram:** [@seneticotv](https://www.instagram.com/seneticotv/)
 <!-- - **LinkedIn:** [Seu Perfil](https://www.linkedin.com/in/SEU_PERFIL/) -->
 
 ---
