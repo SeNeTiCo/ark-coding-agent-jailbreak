@@ -1,0 +1,40 @@
+# Local editors, agents and personal state
+.vscode/
+.idea/
+.vs/
+.cursor/
+.windsurf/
+.codex/
+.claude/
+.cline/
+.agents/
+.aider*
+*.code-workspace
+*.user
+*.suo
+# Secrets and private logs
+.env
+.env.*
+*.log
+*.log.*
+logs/
+private/
+# Generated build/runtime outputs
+/build*/
+/dist/
+/release/
+/publicacao/
+**/bin/
+**/obj/
+**/__pycache__/
+*.pyc
+*.pdb
+*.obj
+*.ilk
+*.idb
+*.tlog
+/third_party/unicorn/
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store

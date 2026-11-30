@@ -1,0 +1,19 @@
+{
+  "repository": "https://github.com/SvenGDK/LibProsperoPKG",
+  "commit": "748eabf1b7d17819528cabf367d8e27109d8fce3",
+  "license": "GPL-3.0-or-later",
+  "files": [
+    {
+      "path": "KrakenDecoder.cs",
+      "sha256": "0c403e14311d040bd609bb3a33f66eeb7f8d10c29e725b9b7aa89e6415e9aea6",
+      "unmodified": true
+    },
+    {
+      "path": "KrakenBitReader.cs",
+      "sha256": "30fee3d54dfa09e1fcea05cb7cd79a3f26e37d776107f6b5e9b9ff8834f03d58",
+      "unmodified": true
+    }
+  ],
+  "adapter": "tools/kraken-worker/Program.cs; isolated standard-input/output protocol",
+  "upstreamAlgorithmsModified": false
+}

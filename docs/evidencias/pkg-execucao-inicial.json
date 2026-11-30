@@ -1,0 +1,1378 @@
+{
+  "containerHashScope": "Cabeçalho de 4096 bytes, não o pacote inteiro",
+  "containerStructureRead": true,
+  "cpuModel": "Modelo x86-64 padrão do Unicorn; fidelidade específica Zen 2 não comprovada",
+  "dependencies": [
+    {
+      "kind": "DT_NEEDED",
+      "name": "Il2cppUserAssemblies.prx",
+      "resolved": false
+    },
+    {
+      "kind": "DT_NEEDED",
+      "name": "PS5Util.prx",
+      "resolved": false
+    },
+    {
+      "kind": "DT_NEEDED",
+      "name": "libSceNetCtl.prx",
+      "resolved": false
+    },
+    {
+      "kind": "DT_NEEDED",
+      "name": "libSceSysmodule.prx",
+      "resolved": false
+    },
+    {
+      "kind": "DT_NEEDED",
+      "name": "libSceNet.prx",
+      "resolved": false
+    },
+    {
+      "kind": "DT_NEEDED",
+      "name": "libSceUserService.prx",
+      "resolved": false
+    },
+    {
+      "kind": "DT_NEEDED",
+      "name": "libSceVideoOut.prx",
+      "resolved": false
+    },
+    {
+      "kind": "DT_NEEDED",
+      "name": "libSceAudioOut.prx",
+      "resolved": false
+    },
+    {
+      "kind": "DT_NEEDED",
+      "name": "libSceAudioIn.prx",
+      "resolved": false
+    },
+    {
+      "kind": "DT_NEEDED",
+      "name": "libScePad.prx",
+      "resolved": false
+    },
+    {
+      "kind": "DT_NEEDED",
+      "name": "libSceIme.prx",
+      "resolved": false
+    },
+    {
+      "kind": "DT_NEEDED",
+      "name": "libSceImeDialog.prx",
+      "resolved": false
+    },
+    {
+      "kind": "DT_NEEDED",
+      "name": "libkernel.prx",
+      "resolved": false
+    },
+    {
+      "kind": "DT_NEEDED",
+      "name": "libSceRtc.prx",
+      "resolved": false
+    },
+    {
+      "kind": "DT_NEEDED",
+      "name": "libSceSystemService.prx",
+      "resolved": false
+    },
+    {
+      "kind": "DT_NEEDED",
+      "name": "libSceHttp.prx",
+      "resolved": false
+    },
+    {
+      "kind": "DT_NEEDED",
+      "name": "libSceHttp2.prx",
+      "resolved": false
+    },
+    {
+      "kind": "DT_NEEDED",
+      "name": "libSceSsl.prx",
+      "resolved": false
+    },
+    {
+      "kind": "DT_NEEDED",
+      "name": "libSceSaveData.native.prx",
+      "resolved": false
+    },
+    {
+      "kind": "DT_NEEDED",
+      "name": "libSceCommonDialog.prx",
+      "resolved": false
+    },
+    {
+      "kind": "DT_NEEDED",
+      "name": "libSceMsgDialog.native.prx",
+      "resolved": false
+    },
+    {
+      "kind": "DT_NEEDED",
+      "name": "libSceAvPlayer.native.prx",
+      "resolved": false
+    },
+    {
+      "kind": "DT_NEEDED",
+      "name": "libSceAppContent.prx",
+      "resolved": false
+    },
+    {
+      "kind": "DT_NEEDED",
+      "name": "libSceWebBrowserDialog.prx",
+      "resolved": false
+    },
+    {
+      "kind": "DT_NEEDED",
+      "name": "libSceAudio3d.prx",
+      "resolved": false
+    },
+    {
+      "kind": "DT_NEEDED",
+      "name": "libSceRemoteplay.prx",
+      "resolved": false
+    },
+    {
+      "kind": "DT_NEEDED",
+      "name": "libSceNpManager.prx",
+      "resolved": false
+    },
+    {
+      "kind": "DT_NEEDED",
+      "name": "libSceMouse.prx",
+      "resolved": false
+    },
+    {
+      "kind": "DT_NEEDED",
+      "name": "libSceAgcDriver.prx",
+      "resolved": false
+    },
+    {
+      "kind": "DT_NEEDED",
+      "name": "libSceAgc.prx",
+      "resolved": false
+    },
+    {
+      "kind": "DT_NEEDED",
+      "name": "libSceAjm.native.prx",
+      "resolved": false
+    },
+    {
+      "kind": "DT_NEEDED",
+      "name": "libSceRazorCpu.prx",
+      "resolved": false
+    },
+    {
+      "kind": "DT_NEEDED",
+      "name": "libSceNpWebApi2.prx",
+      "resolved": false
+    },
+    {
+      "kind": "DT_NEEDED",
+      "name": "libSceRandom.prx",
+      "resolved": false
+    },
+    {
+      "kind": "DT_NEEDED",
+      "name": "libc.prx",
+      "resolved": false
+    },
+    {
+      "kind": "DT_NEEDED",
+      "name": "libSceAmpr.prx",
+      "resolved": false
+    }
+  ],
+  "effectsVerified": true,
+  "elfType": 65040,
+  "engine": "Unicorn 2.1.4",
+  "engineApiMajor": 2,
+  "engineApiMinor": 1,
+  "engineRequested": "Unicorn 2.1.4",
+  "engineStarted": true,
+  "engineVersionPacked": 33621247,
+  "entryAbi": "Registradores zerados e pilha privada; payload_args PS5, TLS e serviços de console não fornecidos",
+  "entryPoint": "0x70",
+  "executableFormat": "ELF64",
+  "executableLocated": true,
+  "executionMode": "Unicorn x86-64 emulado; sem syscalls do host",
+  "experimentCriteriaMet": true,
+  "fihHeader": {
+    "cntOffset": 1118633984,
+    "pfsOffset": 65536,
+    "pfsSize": 1118568448,
+    "signedByte": 0,
+    "superblockOffset": 1117585408,
+    "version": 3
+  },
+  "fihHeaderSha256": "8a8d9eddef51c888fe5c4b8f3ad0ba73b8039f9b5ac6160cef0b7d70dada686b",
+  "fihStructureRead": true,
+  "format": "PKG PS5 FIH",
+  "formatRecognized": true,
+  "fullGameExecution": "Não comprovada",
+  "guestAllocatedBytes": 35673012,
+  "guestMappedPages": 8710,
+  "guestMappingRuns": 5,
+  "guestPageBytes": 4096,
+  "hashScope": "Arquivo ELF completo",
+  "headerHex": "7f46494801000300010000000000000000000100000000000000ac420000000000009d420000000000000100000000000ed8f091d3d5bb2774e979e74ab471fd",
+  "headerSha256": "20b0c8146c73bc083f12f851dbb44a57efd6f88c5ae4d79710921ad028ba741d",
+  "importCompatibility": "Não comprovada",
+  "initialExecution": true,
+  "innerExecutableBytes": 34364360,
+  "innerExecutableLogicalOffset": 12858,
+  "innerPfsRootEntries": [
+    {
+      "inode": 4,
+      "name": ".",
+      "type": 4
+    },
+    {
+      "inode": 4,
+      "name": "..",
+      "type": 5
+    },
+    {
+      "inode": 5,
+      "name": "Media",
+      "type": 3
+    },
+    {
+      "inode": 14,
+      "name": "playgo-chunks",
+      "type": 3
+    },
+    {
+      "inode": 15,
+      "name": "playgo-languages",
+      "type": 3
+    },
+    {
+      "inode": 16,
+      "name": "sce_module",
+      "type": 3
+    },
+    {
+      "inode": 17,
+      "name": "sce_sys",
+      "type": 3
+    },
+    {
+      "inode": 1408,
+      "name": "eboot.bin",
+      "type": 2
+    }
+  ],
+  "innerPfsStructureRead": true,
+  "inputCategory": "PKG genuíno autorizado",
+  "instructionLimit": 100,
+  "instructionsDecoded": 7,
+  "instructionsExecuted": 6,
+  "krakenBlockEvidence": [
+    {
+      "inputBytes": 12363,
+      "inputSha256": "ef4eb2cfec8a49136695036bc44631c00db71337f9b4cf58622ea815c0281a8a",
+      "logical": 8090288128,
+      "outputBytes": 262144,
+      "outputSha256": "f82931ac980e85676ae2d4d1b99e075f9bca2ae0b747b803e54a417966f70539"
+    },
+    {
+      "inputBytes": 21990,
+      "inputSha256": "1fd8f380e528ba22eff75af53e74f45c60099fbca9b658295d3778b56b40e01a",
+      "logical": 8090550272,
+      "outputBytes": 262144,
+      "outputSha256": "e660263b04149d365c1e046a9a40058c14e6b4b8d64846b526a4ef1670a7d5c3"
+    },
+    {
+      "inputBytes": 931,
+      "inputSha256": "6dbadaeee27b36abf9ae3c74fbc4a9d39c7e2ec8bd7fb735909c09fa8d9146ed",
+      "logical": 8090812416,
+      "outputBytes": 262144,
+      "outputSha256": "7f223f58eae77e6ca4989d64d297a44d8eec3cc7ce15267956e0b5fdd8dcc6e1"
+    },
+    {
+      "inputBytes": 416,
+      "inputSha256": "b7421493b678026a51a5390b227ab23f35f022da8a0c6d646bdae30e508e2c89",
+      "logical": 8091074560,
+      "outputBytes": 262144,
+      "outputSha256": "edd1779209a448a27cbc6058e3966a6b16e4276c23cec367dc90d8be197b5996"
+    },
+    {
+      "inputBytes": 10554,
+      "inputSha256": "b94c173794210334ad5bea9bb6a34782b8df2c2793c87bab735f19dcf29de82a",
+      "logical": 8091336704,
+      "outputBytes": 262144,
+      "outputSha256": "cfcfdfd8e423704315f9519f47af0461da4b73810ff95639162a133ea5e09280"
+    },
+    {
+      "inputBytes": 394,
+      "inputSha256": "7a026510e445495f16040406df2fa2b5eb1b0ab39e590368a671d8d55e97d438",
+      "logical": 8091598848,
+      "outputBytes": 262144,
+      "outputSha256": "10f1e25fe06644f1d38da31da61ad715052516643874c0367702e3b710e9dac0"
+    },
+    {
+      "inputBytes": 129,
+      "inputSha256": "926c175843fc6c93cb4cdc4f36265acdedae6a69a3506ecf3a04c4d82d0f2d5e",
+      "logical": 8091860992,
+      "outputBytes": 262144,
+      "outputSha256": "e2b15a99ed0a078949afb47ee4c600760e9b73c4f078ca0aa4e2db5c2d2b89bf"
+    },
+    {
+      "inputBytes": 21990,
+      "inputSha256": "1fd8f380e528ba22eff75af53e74f45c60099fbca9b658295d3778b56b40e01a",
+      "logical": 8090550272,
+      "outputBytes": 262144,
+      "outputSha256": "e660263b04149d365c1e046a9a40058c14e6b4b8d64846b526a4ef1670a7d5c3"
+    },
+    {
+      "inputBytes": 931,
+      "inputSha256": "6dbadaeee27b36abf9ae3c74fbc4a9d39c7e2ec8bd7fb735909c09fa8d9146ed",
+      "logical": 8090812416,
+      "outputBytes": 262144,
+      "outputSha256": "7f223f58eae77e6ca4989d64d297a44d8eec3cc7ce15267956e0b5fdd8dcc6e1"
+    }
+  ],
+  "krakenBlocksDecoded": 9,
+  "krakenDecoder": {
+    "commit": "748eabf1b7d17819528cabf367d8e27109d8fce3",
+    "license": "GPL-3.0-or-later",
+    "mode": "Unmodified managed decoder in a separate bounded process",
+    "repository": "https://github.com/SvenGDK/LibProsperoPKG"
+  },
+  "lastExecutedAddress": "0x79",
+  "loadBias": "0x0",
+  "machine": 62,
+  "memoryChanges": [
+    {
+      "address": "0x7fff0000ffe8",
+      "afterBytes": "0000000000000000",
+      "beforeBytes": "0000000000000000",
+      "verifiedChange": false
+    },
+    {
+      "address": "0x7fff0000ffe0",
+      "afterBytes": "0000000000000000",
+      "beforeBytes": "0000000000000000",
+      "verifiedChange": false
+    },
+    {
+      "address": "0x7fff0000ffd8",
+      "afterBytes": "0000000000000000",
+      "beforeBytes": "0000000000000000",
+      "verifiedChange": false
+    },
+    {
+      "address": "0x7fff0000ffd0",
+      "afterBytes": "0000000000000000",
+      "beforeBytes": "0000000000000000",
+      "verifiedChange": false
+    },
+    {
+      "address": "0x7fff0000ffc8",
+      "afterBytes": "0000000000000000",
+      "beforeBytes": "0000000000000000",
+      "verifiedChange": false
+    }
+  ],
+  "memoryLoaded": true,
+  "napsBytesRead": 36330440,
+  "napsCurrentBlock": {
+    "flags": 0,
+    "logical": 34353722,
+    "packed": 23496,
+    "split": 23496,
+    "stored": 34471936,
+    "unpacked": 23496
+  },
+  "napsHeader": {
+    "fileBoundaries": 1391,
+    "mountBytes": 8092123136,
+    "recordCount": 36069,
+    "tableOffset": 183304,
+    "unitCount": 30869
+  },
+  "napsMapValidated": true,
+  "pagePermissionPolicy": "Permissões por página de 4096 bytes; união de flags em páginas compartilhadas",
+  "pfsDirectoriesRead": true,
+  "pfsHeader": {
+    "blockSize": 65536,
+    "inodeTableBlock": 17053,
+    "inodes": 5,
+    "mode": 13,
+    "superblockOffset": 1117585408,
+    "version": 2
+  },
+  "pfsIntegrity": "Digests e assinaturas não verificados; nenhuma operação de criptografia",
+  "pfsRecognized": true,
+  "pfsRootEntries": [
+    {
+      "flags": 12,
+      "inode": 2,
+      "name": ".",
+      "size": 65536
+    },
+    {
+      "flags": 12,
+      "inode": 2,
+      "name": "..",
+      "size": 65536
+    },
+    {
+      "flags": 13,
+      "inode": 3,
+      "name": "pfs_image.dat",
+      "size": 1116995584
+    },
+    {
+      "flags": 13,
+      "inode": 4,
+      "name": "naps_pkg_layout.dat",
+      "size": 507936
+    }
+  ],
+  "pfsStorageMode": "PPRPLAIN-NOAUTH: armazenamento explicitamente plaintext",
+  "pkgEntries": [
+    {
+      "flags1": 1073741824,
+      "flags2": 0,
+      "id": 1,
+      "name": "",
+      "offset": 14528,
+      "size": 864
+    },
+    {
+      "flags1": 1610612736,
+      "flags2": 0,
+      "id": 16,
+      "name": "",
+      "offset": 8192,
+      "size": 2944
+    },
+    {
+      "flags1": 1610612736,
+      "flags2": 0,
+      "id": 32,
+      "name": "",
+      "offset": 11136,
+      "size": 2048
+    },
+    {
+      "flags1": 1610612736,
+      "flags2": 0,
+      "id": 128,
+      "name": "",
+      "offset": 13184,
+      "size": 480
+    },
+    {
+      "flags1": 1610612736,
+      "flags2": 0,
+      "id": 256,
+      "name": "",
+      "offset": 13664,
+      "size": 864
+    },
+    {
+      "flags1": 1073741824,
+      "flags2": 0,
+      "id": 512,
+      "name": "",
+      "offset": 15392,
+      "size": 231
+    },
+    {
+      "flags1": 2147483648,
+      "flags2": 12288,
+      "id": 1024,
+      "name": "",
+      "offset": 18864,
+      "size": 1024
+    },
+    {
+      "flags1": 2147483648,
+      "flags2": 16384,
+      "id": 1025,
+      "name": "",
+      "offset": 19888,
+      "size": 512
+    },
+    {
+      "flags1": 2147483648,
+      "flags2": 12288,
+      "id": 1026,
+      "name": "",
+      "offset": 20400,
+      "size": 160
+    },
+    {
+      "flags1": 134217728,
+      "flags2": 0,
+      "id": 1034,
+      "name": "",
+      "offset": 21648,
+      "size": 546176
+    },
+    {
+      "flags1": 134217728,
+      "flags2": 0,
+      "id": 4097,
+      "name": "playgo-chunk.dat",
+      "offset": 567824,
+      "size": 6736
+    },
+    {
+      "flags1": 134217728,
+      "flags2": 0,
+      "id": 4102,
+      "name": "pic1.png",
+      "offset": 574560,
+      "size": 5694150
+    },
+    {
+      "flags1": 134217728,
+      "flags2": 0,
+      "id": 4608,
+      "name": "icon0.png",
+      "offset": 6268720,
+      "size": 368656
+    },
+    {
+      "flags1": 134217728,
+      "flags2": 0,
+      "id": 4640,
+      "name": "pic0.png",
+      "offset": 6637376,
+      "size": 5694150
+    },
+    {
+      "flags1": 134217728,
+      "flags2": 0,
+      "id": 4736,
+      "name": "icon0.dds",
+      "offset": 12331536,
+      "size": 262292
+    },
+    {
+      "flags1": 134217728,
+      "flags2": 0,
+      "id": 4768,
+      "name": "pic0.dds",
+      "offset": 12593840,
+      "size": 8294548
+    },
+    {
+      "flags1": 134217728,
+      "flags2": 0,
+      "id": 4800,
+      "name": "pic1.dds",
+      "offset": 20888400,
+      "size": 8294548
+    },
+    {
+      "flags1": 134217728,
+      "flags2": 0,
+      "id": 5248,
+      "name": "trophy2/trophy00.ucp",
+      "offset": 29182960,
+      "size": 8446384
+    },
+    {
+      "flags1": 134217728,
+      "flags2": 0,
+      "id": 5280,
+      "name": "uds/uds00.ucp",
+      "offset": 37629344,
+      "size": 41920
+    },
+    {
+      "flags1": 0,
+      "flags2": 0,
+      "id": 8192,
+      "name": "param.json",
+      "offset": 15632,
+      "size": 3227
+    },
+    {
+      "flags1": 134217728,
+      "flags2": 0,
+      "id": 8208,
+      "name": "playgo-hash-table.dat",
+      "offset": 37671264,
+      "size": 11160
+    },
+    {
+      "flags1": 134217728,
+      "flags2": 0,
+      "id": 8209,
+      "name": "playgo-ficm.dat",
+      "offset": 37682432,
+      "size": 2792
+    },
+    {
+      "flags1": 2147483648,
+      "flags2": 12288,
+      "id": 8224,
+      "name": "uds/npbind.dat",
+      "offset": 20560,
+      "size": 532
+    },
+    {
+      "flags1": 2147483648,
+      "flags2": 12288,
+      "id": 8225,
+      "name": "trophy2/npbind.dat",
+      "offset": 21104,
+      "size": 532
+    },
+    {
+      "flags1": 134217728,
+      "flags2": 0,
+      "id": 8256,
+      "name": "pic2.png",
+      "offset": 37685232,
+      "size": 450029
+    },
+    {
+      "flags1": 134217728,
+      "flags2": 0,
+      "id": 8288,
+      "name": "pic2.dds",
+      "offset": 38135264,
+      "size": 8294548
+    },
+    {
+      "flags1": 134217728,
+      "flags2": 0,
+      "id": 12288,
+      "name": "playgo-scenario.json",
+      "offset": 46429824,
+      "size": 370
+    }
+  ],
+  "pkgEntryCount": 27,
+  "pkgMetadata": {
+    "addcont": {
+      "serviceIdForSharing": [
+        "                   ",
+        "                   ",
+        "                   ",
+        "                   ",
+        "                   ",
+        "                   ",
+        "                   "
+      ]
+    },
+    "ageLevel": {
+      "AE": 12,
+      "AR": 13,
+      "AT": 12,
+      "AU": 15,
+      "BE": 12,
+      "BG": 12,
+      "BH": 12,
+      "BO": 13,
+      "BR": 12,
+      "CA": 13,
+      "CH": 12,
+      "CL": 13,
+      "CO": 13,
+      "CR": 13,
+      "CY": 12,
+      "CZ": 12,
+      "DE": 12,
+      "DK": 12,
+      "EC": 13,
+      "ES": 12,
+      "FI": 12,
+      "FR": 12,
+      "GB": 12,
+      "GR": 12,
+      "GT": 13,
+      "HK": 12,
+      "HN": 13,
+      "HR": 12,
+      "HU": 12,
+      "ID": 12,
+      "IE": 12,
+      "IL": 12,
+      "IN": 12,
+      "IS": 12,
+      "IT": 12,
+      "JP": 12,
+      "KR": 15,
+      "KW": 12,
+      "LB": 12,
+      "LU": 12,
+      "MT": 12,
+      "MX": 13,
+      "MY": 12,
+      "NI": 13,
+      "NL": 12,
+      "NO": 12,
+      "NZ": 15,
+      "OM": 12,
+      "PA": 13,
+      "PE": 13,
+      "PL": 12,
+      "PT": 12,
+      "PY": 13,
+      "QA": 12,
+      "RO": 12,
+      "RU": 16,
+      "SA": 12,
+      "SE": 12,
+      "SG": 12,
+      "SI": 12,
+      "SK": 12,
+      "SV": 13,
+      "TH": 12,
+      "TR": 12,
+      "TW": 15,
+      "UA": 12,
+      "US": 13,
+      "UY": 13,
+      "ZA": 12,
+      "default": 16
+    },
+    "applicationCategoryType": 0,
+    "applicationDrmType": "standard",
+    "attribute": 0,
+    "attribute2": 0,
+    "attribute3": 4194308,
+    "attributePub": 0,
+    "conceptId": "10013975",
+    "contentBadgeType": 1,
+    "contentId": "UB0478-PPSA28158_00-0158121049954395",
+    "contentVersion": "01.001.000",
+    "downloadDataSize": 0,
+    "localizedParameters": {
+      "de-DE": {
+        "titleName": "Spiritfall"
+      },
+      "defaultLanguage": "en-US",
+      "en-US": {
+        "titleName": "Spiritfall"
+      },
+      "es-419": {
+        "titleName": "Spiritfall"
+      },
+      "es-ES": {
+        "titleName": "Spiritfall"
+      },
+      "fr-FR": {
+        "titleName": "Spiritfall"
+      },
+      "it-IT": {
+        "titleName": "Spiritfall"
+      },
+      "ja-JP": {
+        "titleName": "スピリットフォール"
+      },
+      "ko-KR": {
+        "titleName": "Spiritfall"
+      },
+      "pl-PL": {
+        "titleName": "Spiritfall"
+      },
+      "pt-BR": {
+        "titleName": "Spiritfall"
+      },
+      "ru-RU": {
+        "titleName": "Spiritfall"
+      },
+      "zh-Hans": {
+        "titleName": "Spiritfall"
+      },
+      "zh-Hant": {
+        "titleName": "Spiritfall"
+      }
+    },
+    "masterVersion": "01.03",
+    "pubtools": {
+      "creationDate": "2026-11-26 23:25:57",
+      "toolVersion": "2.79"
+    },
+    "requiredSystemSoftwareVersion": "0x1000000000000000",
+    "savedata": {
+      "titleIdForTransferringPs4": [
+        "CUSA53481"
+      ]
+    },
+    "sdkVersion": "0x1000000000000000",
+    "titleId": "PPSA28158",
+    "userDefinedParam1": 0,
+    "userDefinedParam2": 0,
+    "userDefinedParam3": 0,
+    "userDefinedParam4": 0,
+    "versionFileUri": "                                                                                                                                                                                                                                                               "
+  },
+  "pkgTableOffset": "0x3560",
+  "platformProfile": "PS5 FIH (estrutura; autenticidade não verificada)",
+  "protectedContent": false,
+  "provenancePolicy": "Categoria declarada pelo chamador; autenticidade não inferida do conteúdo",
+  "registersAfter": {
+    "R10": "0x0",
+    "R11": "0x0",
+    "R12": "0x0",
+    "R13": "0x0",
+    "R14": "0x0",
+    "R15": "0x0",
+    "R8": "0x0",
+    "R9": "0x0",
+    "RAX": "0x0",
+    "RBP": "0x7fff0000ffe8",
+    "RBX": "0x0",
+    "RCX": "0x0",
+    "RDI": "0x0",
+    "RDX": "0x0",
+    "RFLAGS": "0x2",
+    "RIP": "0x7a",
+    "RSI": "0x0",
+    "RSP": "0x7fff0000ffc8"
+  },
+  "registersBefore": {
+    "R10": "0x0",
+    "R11": "0x0",
+    "R12": "0x0",
+    "R13": "0x0",
+    "R14": "0x0",
+    "R15": "0x0",
+    "R8": "0x0",
+    "R9": "0x0",
+    "RAX": "0x0",
+    "RBP": "0x0",
+    "RBX": "0x0",
+    "RCX": "0x0",
+    "RDI": "0x0",
+    "RDX": "0x0",
+    "RFLAGS": "0x2",
+    "RIP": "0x70",
+    "RSI": "0x0",
+    "RSP": "0x7fff0000fff0"
+  },
+  "relocations": "Resolução de símbolos/relocations não aplicada; limites registrados ao alcançar dependências",
+  "segments": [
+    {
+      "address": "0x0",
+      "bssZeroInitialized": true,
+      "fileBytes": 27228636,
+      "flags": 1,
+      "memoryBytes": 27228636,
+      "offset": "0x4000"
+    },
+    {
+      "address": "0x19f8000",
+      "bssZeroInitialized": true,
+      "fileBytes": 3427824,
+      "flags": 4,
+      "memoryBytes": 3427824,
+      "offset": "0x19fc000"
+    },
+    {
+      "address": "0x1d40000",
+      "bssZeroInitialized": true,
+      "fileBytes": 650840,
+      "flags": 6,
+      "memoryBytes": 655360,
+      "offset": "0x1d44000"
+    },
+    {
+      "address": "0x1de0000",
+      "bssZeroInitialized": true,
+      "fileBytes": 1712888,
+      "flags": 6,
+      "memoryBytes": 3021648,
+      "offset": "0x1de4000"
+    },
+    {
+      "address": "0x20c1b50",
+      "bssZeroInitialized": true,
+      "fileBytes": 1274008,
+      "flags": 0,
+      "memoryBytes": 1274008,
+      "offset": "0x1f89b50"
+    }
+  ],
+  "selfAccessibleExtraInfo": {
+    "appVersion": "0x0",
+    "authId": "0x3100000000000001",
+    "firmwareVersion": "0x0",
+    "offset": 1264,
+    "type": "0x1"
+  },
+  "selfEmbeddedEntryPoint": "0x70",
+  "selfEmbeddedMachine": 62,
+  "selfEntries": [
+    {
+      "compressed": false,
+      "elfSegmentIndex": 1,
+      "encrypted": false,
+      "offset": 2960,
+      "plainBytes": 53184,
+      "properties": "0x110004",
+      "storedBytes": 53184
+    },
+    {
+      "compressed": false,
+      "elfSegmentIndex": 0,
+      "encrypted": false,
+      "offset": 56144,
+      "plainBytes": 27228636,
+      "properties": "0x2804",
+      "storedBytes": 27228636
+    },
+    {
+      "compressed": false,
+      "elfSegmentIndex": 3,
+      "encrypted": false,
+      "offset": 27284784,
+      "plainBytes": 6720,
+      "properties": "0x310004",
+      "storedBytes": 6720
+    },
+    {
+      "compressed": false,
+      "elfSegmentIndex": 1,
+      "encrypted": false,
+      "offset": 27291504,
+      "plainBytes": 3427824,
+      "properties": "0x102804",
+      "storedBytes": 3427824
+    },
+    {
+      "compressed": false,
+      "elfSegmentIndex": 5,
+      "encrypted": false,
+      "offset": 30719328,
+      "plainBytes": 1280,
+      "properties": "0x510004",
+      "storedBytes": 1280
+    },
+    {
+      "compressed": false,
+      "elfSegmentIndex": 3,
+      "encrypted": false,
+      "offset": 30720608,
+      "plainBytes": 650840,
+      "properties": "0x302804",
+      "storedBytes": 650840
+    },
+    {
+      "compressed": false,
+      "elfSegmentIndex": 7,
+      "encrypted": false,
+      "offset": 31371456,
+      "plainBytes": 3360,
+      "properties": "0x710004",
+      "storedBytes": 3360
+    },
+    {
+      "compressed": false,
+      "elfSegmentIndex": 7,
+      "encrypted": false,
+      "offset": 31374816,
+      "plainBytes": 1712888,
+      "properties": "0x702804",
+      "storedBytes": 1712888
+    },
+    {
+      "compressed": false,
+      "elfSegmentIndex": 9,
+      "encrypted": false,
+      "offset": 33087712,
+      "plainBytes": 2496,
+      "properties": "0x910004",
+      "storedBytes": 2496
+    },
+    {
+      "compressed": false,
+      "elfSegmentIndex": 8,
+      "encrypted": false,
+      "offset": 33090208,
+      "plainBytes": 1274008,
+      "properties": "0x802804",
+      "storedBytes": 1274008
+    },
+    {
+      "compressed": false,
+      "elfSegmentIndex": 11,
+      "encrypted": false,
+      "offset": 34364224,
+      "plainBytes": 32,
+      "properties": "0xb10004",
+      "storedBytes": 32
+    },
+    {
+      "compressed": false,
+      "elfSegmentIndex": 11,
+      "encrypted": false,
+      "offset": 34364256,
+      "plainBytes": 104,
+      "properties": "0xb02804",
+      "storedBytes": 104
+    }
+  ],
+  "selfHeader": {
+    "declaredFileSize": 34364360,
+    "entries": 12,
+    "headerSize": 1376,
+    "metadataSize": 1584,
+    "mode": 1,
+    "version": 16
+  },
+  "selfHeaderRead": true,
+  "selfMetadataDeclaredBytes": 1584,
+  "selfPlatformProfile": "PS5 SELF",
+  "selfReconstructedElf": true,
+  "selfSha256": "1df80d807d1b674138a8d34feda913f4a34680ad6af675ddca4707939bf2eccc",
+  "selfSignatureValidation": "Não realizada; reconhecimento estrutural não valida autenticidade",
+  "sha256": "b50aab003073a7e3440280e22743a9e1c8762d79e723d4d545f80dd3fdfcf98d",
+  "sourceFileBytes": 1169628164,
+  "sourceFormat": "PKG PS5 FIH",
+  "sourceHashScope": "Arquivo de origem completo, leitura em blocos de 1 MiB",
+  "sourceSha256": "63b45b5dc57494f8b43c4e4bb00a55b64c9a5d68072cee3d32e1485f151ad33b",
+  "stopReason": "Acesso inválido à memória: tipo 23, endereço 0x0, tamanho 4",
+  "structureRead": true,
+  "structureScope": "Cabeçalho ELF64 e segmentos PT_LOAD; sem resolução de bibliotecas/relocations",
+  "timeLimitMs": 1000,
+  "trace": [
+    {
+      "after": {
+        "R10": "0x0",
+        "R11": "0x0",
+        "R12": "0x0",
+        "R13": "0x0",
+        "R14": "0x0",
+        "R15": "0x0",
+        "R8": "0x0",
+        "R9": "0x0",
+        "RAX": "0x0",
+        "RBP": "0x0",
+        "RBX": "0x0",
+        "RCX": "0x0",
+        "RDI": "0x0",
+        "RDX": "0x0",
+        "RFLAGS": "0x2",
+        "RIP": "0x71",
+        "RSI": "0x0",
+        "RSP": "0x7fff0000ffe8"
+      },
+      "assembly": "Mnemônico textual não fornecido pelo Unicorn",
+      "before": {
+        "R10": "0x0",
+        "R11": "0x0",
+        "R12": "0x0",
+        "R13": "0x0",
+        "R14": "0x0",
+        "R15": "0x0",
+        "R8": "0x0",
+        "R9": "0x0",
+        "RAX": "0x0",
+        "RBP": "0x0",
+        "RBX": "0x0",
+        "RCX": "0x0",
+        "RDI": "0x0",
+        "RDX": "0x0",
+        "RFLAGS": "0x2",
+        "RIP": "0x70",
+        "RSI": "0x0",
+        "RSP": "0x7fff0000fff0"
+      },
+      "bytes": "55",
+      "decodedByEngine": true,
+      "effectVerified": true,
+      "executed": true,
+      "pc": "0x70"
+    },
+    {
+      "after": {
+        "R10": "0x0",
+        "R11": "0x0",
+        "R12": "0x0",
+        "R13": "0x0",
+        "R14": "0x0",
+        "R15": "0x0",
+        "R8": "0x0",
+        "R9": "0x0",
+        "RAX": "0x0",
+        "RBP": "0x7fff0000ffe8",
+        "RBX": "0x0",
+        "RCX": "0x0",
+        "RDI": "0x0",
+        "RDX": "0x0",
+        "RFLAGS": "0x2",
+        "RIP": "0x74",
+        "RSI": "0x0",
+        "RSP": "0x7fff0000ffe8"
+      },
+      "assembly": "Mnemônico textual não fornecido pelo Unicorn",
+      "before": {
+        "R10": "0x0",
+        "R11": "0x0",
+        "R12": "0x0",
+        "R13": "0x0",
+        "R14": "0x0",
+        "R15": "0x0",
+        "R8": "0x0",
+        "R9": "0x0",
+        "RAX": "0x0",
+        "RBP": "0x0",
+        "RBX": "0x0",
+        "RCX": "0x0",
+        "RDI": "0x0",
+        "RDX": "0x0",
+        "RFLAGS": "0x2",
+        "RIP": "0x71",
+        "RSI": "0x0",
+        "RSP": "0x7fff0000ffe8"
+      },
+      "bytes": "4889e5",
+      "decodedByEngine": true,
+      "effectVerified": true,
+      "executed": true,
+      "pc": "0x71"
+    },
+    {
+      "after": {
+        "R10": "0x0",
+        "R11": "0x0",
+        "R12": "0x0",
+        "R13": "0x0",
+        "R14": "0x0",
+        "R15": "0x0",
+        "R8": "0x0",
+        "R9": "0x0",
+        "RAX": "0x0",
+        "RBP": "0x7fff0000ffe8",
+        "RBX": "0x0",
+        "RCX": "0x0",
+        "RDI": "0x0",
+        "RDX": "0x0",
+        "RFLAGS": "0x2",
+        "RIP": "0x76",
+        "RSI": "0x0",
+        "RSP": "0x7fff0000ffe0"
+      },
+      "assembly": "Mnemônico textual não fornecido pelo Unicorn",
+      "before": {
+        "R10": "0x0",
+        "R11": "0x0",
+        "R12": "0x0",
+        "R13": "0x0",
+        "R14": "0x0",
+        "R15": "0x0",
+        "R8": "0x0",
+        "R9": "0x0",
+        "RAX": "0x0",
+        "RBP": "0x7fff0000ffe8",
+        "RBX": "0x0",
+        "RCX": "0x0",
+        "RDI": "0x0",
+        "RDX": "0x0",
+        "RFLAGS": "0x2",
+        "RIP": "0x74",
+        "RSI": "0x0",
+        "RSP": "0x7fff0000ffe8"
+      },
+      "bytes": "4157",
+      "decodedByEngine": true,
+      "effectVerified": true,
+      "executed": true,
+      "pc": "0x74"
+    },
+    {
+      "after": {
+        "R10": "0x0",
+        "R11": "0x0",
+        "R12": "0x0",
+        "R13": "0x0",
+        "R14": "0x0",
+        "R15": "0x0",
+        "R8": "0x0",
+        "R9": "0x0",
+        "RAX": "0x0",
+        "RBP": "0x7fff0000ffe8",
+        "RBX": "0x0",
+        "RCX": "0x0",
+        "RDI": "0x0",
+        "RDX": "0x0",
+        "RFLAGS": "0x2",
+        "RIP": "0x78",
+        "RSI": "0x0",
+        "RSP": "0x7fff0000ffd8"
+      },
+      "assembly": "Mnemônico textual não fornecido pelo Unicorn",
+      "before": {
+        "R10": "0x0",
+        "R11": "0x0",
+        "R12": "0x0",
+        "R13": "0x0",
+        "R14": "0x0",
+        "R15": "0x0",
+        "R8": "0x0",
+        "R9": "0x0",
+        "RAX": "0x0",
+        "RBP": "0x7fff0000ffe8",
+        "RBX": "0x0",
+        "RCX": "0x0",
+        "RDI": "0x0",
+        "RDX": "0x0",
+        "RFLAGS": "0x2",
+        "RIP": "0x76",
+        "RSI": "0x0",
+        "RSP": "0x7fff0000ffe0"
+      },
+      "bytes": "4156",
+      "decodedByEngine": true,
+      "effectVerified": true,
+      "executed": true,
+      "pc": "0x76"
+    },
+    {
+      "after": {
+        "R10": "0x0",
+        "R11": "0x0",
+        "R12": "0x0",
+        "R13": "0x0",
+        "R14": "0x0",
+        "R15": "0x0",
+        "R8": "0x0",
+        "R9": "0x0",
+        "RAX": "0x0",
+        "RBP": "0x7fff0000ffe8",
+        "RBX": "0x0",
+        "RCX": "0x0",
+        "RDI": "0x0",
+        "RDX": "0x0",
+        "RFLAGS": "0x2",
+        "RIP": "0x79",
+        "RSI": "0x0",
+        "RSP": "0x7fff0000ffd0"
+      },
+      "assembly": "Mnemônico textual não fornecido pelo Unicorn",
+      "before": {
+        "R10": "0x0",
+        "R11": "0x0",
+        "R12": "0x0",
+        "R13": "0x0",
+        "R14": "0x0",
+        "R15": "0x0",
+        "R8": "0x0",
+        "R9": "0x0",
+        "RAX": "0x0",
+        "RBP": "0x7fff0000ffe8",
+        "RBX": "0x0",
+        "RCX": "0x0",
+        "RDI": "0x0",
+        "RDX": "0x0",
+        "RFLAGS": "0x2",
+        "RIP": "0x78",
+        "RSI": "0x0",
+        "RSP": "0x7fff0000ffd8"
+      },
+      "bytes": "53",
+      "decodedByEngine": true,
+      "effectVerified": true,
+      "executed": true,
+      "pc": "0x78"
+    },
+    {
+      "after": {
+        "R10": "0x0",
+        "R11": "0x0",
+        "R12": "0x0",
+        "R13": "0x0",
+        "R14": "0x0",
+        "R15": "0x0",
+        "R8": "0x0",
+        "R9": "0x0",
+        "RAX": "0x0",
+        "RBP": "0x7fff0000ffe8",
+        "RBX": "0x0",
+        "RCX": "0x0",
+        "RDI": "0x0",
+        "RDX": "0x0",
+        "RFLAGS": "0x2",
+        "RIP": "0x7a",
+        "RSI": "0x0",
+        "RSP": "0x7fff0000ffc8"
+      },
+      "assembly": "Mnemônico textual não fornecido pelo Unicorn",
+      "before": {
+        "R10": "0x0",
+        "R11": "0x0",
+        "R12": "0x0",
+        "R13": "0x0",
+        "R14": "0x0",
+        "R15": "0x0",
+        "R8": "0x0",
+        "R9": "0x0",
+        "RAX": "0x0",
+        "RBP": "0x7fff0000ffe8",
+        "RBX": "0x0",
+        "RCX": "0x0",
+        "RDI": "0x0",
+        "RDX": "0x0",
+        "RFLAGS": "0x2",
+        "RIP": "0x79",
+        "RSI": "0x0",
+        "RSP": "0x7fff0000ffd0"
+      },
+      "bytes": "50",
+      "decodedByEngine": true,
+      "effectVerified": true,
+      "executed": true,
+      "pc": "0x79"
+    },
+    {
+      "afterAttempt": {
+        "R10": "0x0",
+        "R11": "0x0",
+        "R12": "0x0",
+        "R13": "0x0",
+        "R14": "0x0",
+        "R15": "0x0",
+        "R8": "0x0",
+        "R9": "0x0",
+        "RAX": "0x0",
+        "RBP": "0x7fff0000ffe8",
+        "RBX": "0x0",
+        "RCX": "0x0",
+        "RDI": "0x0",
+        "RDX": "0x0",
+        "RFLAGS": "0x2",
+        "RIP": "0x7a",
+        "RSI": "0x0",
+        "RSP": "0x7fff0000ffc8"
+      },
+      "before": {
+        "R10": "0x0",
+        "R11": "0x0",
+        "R12": "0x0",
+        "R13": "0x0",
+        "R14": "0x0",
+        "R15": "0x0",
+        "R8": "0x0",
+        "R9": "0x0",
+        "RAX": "0x0",
+        "RBP": "0x7fff0000ffe8",
+        "RBX": "0x0",
+        "RCX": "0x0",
+        "RDI": "0x0",
+        "RDX": "0x0",
+        "RFLAGS": "0x2",
+        "RIP": "0x7a",
+        "RSI": "0x0",
+        "RSP": "0x7fff0000ffc8"
+      },
+      "bytes": "448b37",
+      "completionVerified": false,
+      "decodedByEngine": true,
+      "executed": false,
+      "executionAttempted": true,
+      "pc": "0x7a"
+    }
+  ]
+}

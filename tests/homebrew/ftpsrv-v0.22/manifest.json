@@ -1,0 +1,12 @@
+{
+  "category": "Homebrew aberto PS5; não é backup de jogo comercial",
+  "repository": "https://github.com/ps5-payload-dev/ftpsrv",
+  "release": "v0.22",
+  "commit": "92072f2694fdd804718cebfe0cc49fe7fe4aab82",
+  "binaryURL": "https://github.com/ps5-payload-dev/ftpsrv/releases/download/v0.22/ftpsrv-ps5.elf",
+  "sha256": "41148c2c1cad1ea9e7cfde03e389fa918e3338e896d06167346de09adbdc8757",
+  "license": "GPL-3.0-or-later",
+  "sourceArchive": "third_party/research/ftpsrv-source.zip",
+  "sourceArchiveSha256": "8f8a3d2d68dcb19be85acb782d7b8eb6e8bc932a2e4b2328329cf7fd14393e96",
+  "expectedFirstInstruction": "48 89 25 b5 c5 01 00: MOV [RIP+0x1c5b5], RSP"
+}

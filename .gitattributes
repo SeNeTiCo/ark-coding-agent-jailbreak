@@ -1,0 +1,13 @@
+*.cpp text eol=lf
+*.hpp text eol=lf
+*.cs text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.cmd text eol=crlf
+*.elf binary
+*.bin binary
+*.pkg binary
+*.self binary
+*.pfs binary
+*.whl binary
+*.zip binary
